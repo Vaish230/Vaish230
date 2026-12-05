@@ -7,7 +7,6 @@
 <br/>
 
 <a href="https://github.com/Vaish230"><img src="https://img.shields.io/badge/GitHub-Vaish230-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/></a>
 <a href="mailto:vaishnavi230906@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://leetcode.com/u/vaish_23/"><img src="https://img.shields.io/badge/LeetCode-vaish__23-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
 
@@ -57,7 +56,7 @@ I'm especially drawn to **backend engineering, full-stack development and applie
 
 ## 🚀 Selected builds
 
-A selection of projects that reflect the kind of problems I enjoy working on — from full-stack products to applied ML systems.
+These are the three projects I'm currently choosing to put front and centre.
 
 <table>
 <tr>
@@ -79,6 +78,24 @@ A role-based hotel operations platform designed around QR-based customer orderin
 </td>
 <td width="50%" valign="top">
 
+### 🛡️ [SecureSurf](https://github.com/Vaish230/extension)
+
+**ML-powered phishing detection extension**
+
+A browser extension that analyses suspicious URLs and helps users recognise potential phishing threats.
+
+- Chrome Extension Manifest V3.
+- URL feature extraction and ML-based prediction.
+- Python backend with trained URL and email models.
+- Educational warning overlay and browser popup.
+
+**Python · Flask · Scikit-learn · JavaScript · Chrome APIs**
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
 ### 🤖 [UseGPT](https://github.com/Vaish230/usegpt)
 
 **Full-stack AI chat application**
@@ -94,81 +111,7 @@ An AI chat experience built around conversations, user authentication and an LLM
 
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🛡️ [SecureSurf](https://github.com/Vaish230/extension)
-
-**ML-powered phishing detection extension**
-
-A browser extension that analyses suspicious URLs and helps users recognise potential phishing threats.
-
-- Chrome Extension Manifest V3.
-- URL feature extraction and ML-based prediction.
-- Python backend with trained URL and email models.
-- Educational warning overlay and browser popup.
-
-**Python · Flask · Scikit-learn · JavaScript · Chrome APIs**
-
-</td>
-<td width="50%" valign="top">
-
-### 💳 [Revenue Recovery Engine](https://github.com/Vaish230/buildathon)
-
-**AI-assisted payment recovery workflow**
-
-A buildathon project exploring how failed payment events can be prioritised and routed through recovery strategies.
-
-- ML-based recovery probability scoring.
-- Opportunity scoring using value and urgency signals.
-- Action selection and recovery orchestration.
-- Execution logs and recovery simulation.
-
-**Python · Scikit-learn · Pandas · FastAPI · React**
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📈 [Stock Brokerage Platform](https://github.com/Vaish230/Stock-Brokerage-Platform)
-
-**Full-stack stock trading application**
-
-A web application exploring portfolio workflows, holdings, positions and market-style dashboards.
-
-- User authentication and portfolio views.
-- Watchlists, holdings and positions.
-- Profit/loss visualisation and dashboard UI.
-
-**React · Node.js · Express · MongoDB · JWT**
-
-</td>
-<td width="50%" valign="top">
-
-### 🌍 [WanderPhile](https://github.com/Vaish230/WanderPhile)
-
-**Travel listings platform**
-
-A full-stack travel listing application with user-generated reviews and location-aware discovery.
-
-- Listing creation and management.
-- Authentication and authorisation.
-- Reviews, image uploads and map integration.
-- Persistent data with MongoDB.
-
-**Node.js · Express · MongoDB · EJS · Mapbox · Cloudinary**
-
-[Live application ↗](https://wanderphile.onrender.com)
-
-</td>
-</tr>
 </table>
-
-### 🧪 Also exploring
-
-- **[DevSync](https://github.com/Vaish230/DevSync)** — a developer-focused activity and collaboration platform, with architecture and feature planning for activity tracking and real-time communication.
-- **[Cosmos](https://github.com/Vaish230/cosmos)** — a real-time proximity-based chat experiment.
 
 ---
 
@@ -195,10 +138,7 @@ A full-stack travel listing application with user-generated reviews and location
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Vaish230&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=E6EDF3&rank_icon=github" alt="GitHub statistics"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vaish230&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=E6EDF3" alt="Most used languages"/>
-
-<img src="https://streak-stats.demolab.com?user=Vaish230&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=A78BFA&sideLabels=A78BFA&dates=8B949E" alt="GitHub contribution streak"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Vaish230&show_icons=true&hide_border=true&include_all_commits=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=E6EDF3&rank_icon=github" width="90%" alt="Vaish's GitHub statistics"/>
 
 </div>
 
