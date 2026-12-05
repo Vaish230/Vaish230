@@ -16,17 +16,16 @@
 
 ## 👋 A little about me
 
-Hey, I'm **Vaishnavi** — a third-year Information Technology undergrad who enjoys understanding how software works beneath the surface and turning ideas into useful products.
+Hey, I'm **Vaishnavi** - a third-year Information Technology undergrad who enjoys understanding how software works beneath the surface and turning ideas into useful products.
 
 I'm especially drawn to **backend engineering, full-stack development and applied AI**. I like working on the parts that make an application dependable: APIs, authentication, data models, integrations, business logic and the systems connecting everything together.
 
-- 🔭 **Currently building:** HotelOS — a QR-based hotel management and ordering platform.
+- 🔭 **Currently building:** HotelOS - a QR-based hotel management and ordering platform.
 - 🧩 **Interested in:** Backend systems, developer tools, AI-powered products and automation.
 - 🌱 **Currently exploring:** TypeScript, Bun, PostgreSQL, Prisma, Docker and practical AI workflows.
 - 🎯 **Looking for:** Software engineering / backend / full-stack internship opportunities.
 - ⚡ **Outside projects:** DSA, hackathons and breaking down how real-world products are engineered.
 
-> I prefer building something useful, understanding the trade-offs, and improving it over chasing another tutorial project.
 
 ---
 
@@ -128,7 +127,6 @@ An AI chat experience built around conversations, user authentication and an LLM
 <img src="https://img.shields.io/badge/Problems_Solved-300%2B-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="300 plus problems"/>
 <img src="https://img.shields.io/badge/Contest_Rating-1420-7C3AED?style=flat-square" alt="Contest rating 1420"/>
 
-<sub>I use problem solving to sharpen fundamentals, practise consistency and get better at reasoning about trade-offs.</sub>
 
 </div>
 
@@ -137,10 +135,10 @@ An AI chat experience built around conversations, user authentication and an LLM
 
 ## 🏅 A few milestones
 
-- 🏆 **HackHive 2.0** — College-level hackathon finalist.
-- 📊 **Kaggle** — Earned 6 platform badges.
-- 💼 **Forage** — Completed 2 virtual job simulations, including Tata.
-- 🧩 **LeetCode** — 300+ problems solved; contest rating of 1420.
+- 🏆 **HackHive 2.0** - College-level hackathon finalist.
+- 📊 **Kaggle** - Earned 6 platform badges.
+- 💼 **Forage** - Completed 2 virtual job simulations, including Tata.
+- 🧩 **LeetCode** - 300+ problems solved; contest rating of 1420.
 
 ---
 
