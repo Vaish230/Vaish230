@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0B1020,45:312E81,100:7C3AED&text=VAISH&fontColor=FFFFFF&fontSize=76&fontAlignY=38&desc=FULL-STACK%20ENGINEERING%20%E2%80%A2%20BACKEND%20%E2%80%A2%20APPLIED%20AI&descAlignY=61&descSize=15&animation=fadeIn" width="100%" alt="Vaish — Full-stack engineering, backend and applied AI" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0B1020,45:312E81,100:7C3AED&text=VAISHNAVI&fontColor=FFFFFF&fontSize=76&fontAlignY=38&desc=FULL-STACK%20ENGINEERING%20%E2%80%A2%20BACKEND%20%E2%80%A2%20APPLIED%20AI&descAlignY=61&descSize=15&animation=fadeIn" width="100%" alt="Full-stack engineering, backend and applied AI" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=720&lines=I+turn+ideas+into+working+software.;I+care+about+what+happens+behind+the+UI.;Building+systems.+Solving+problems.+Learning+by+shipping." alt="Intro" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=720&lines=Eat.+Sleep.+Code.+Repeat.;It%27s+not+a+bug%2C+it%27s+an+undocumented+feature.;Building+systems.+Solving+problems.+Learning+by+shipping." alt="Intro" />
 
 <br/>
 
@@ -16,7 +16,7 @@
 
 ## 👋 A little about me
 
-Hey, I'm **Vaish** — a third-year Information Technology undergrad who enjoys understanding how software works beneath the surface and turning ideas into useful products.
+Hey, I'm **Vaishnavi** — a third-year Information Technology undergrad who enjoys understanding how software works beneath the surface and turning ideas into useful products.
 
 I'm especially drawn to **backend engineering, full-stack development and applied AI**. I like working on the parts that make an application dependable: APIs, authentication, data models, integrations, business logic and the systems connecting everything together.
 
@@ -134,20 +134,6 @@ An AI chat experience built around conversations, user authentication and an LLM
 
 ---
 
-## 📊 GitHub analytics
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Vaish230&theme=dark&hide_border=true&background=0D1117&ring=A855F7&fire=D946EF&currStreakNum=F5F3FF&sideNums=F5F3FF&currStreakLabel=C084FC&sideLabels=A78BFA&dates=9CA3AF" width="90%" alt="Vaish's GitHub contribution streak"/>
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api?username=Vaish230&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C084FC&icon_color=A855F7&text_color=E5E7EB&rank_icon=github" width="49%" alt="Vaish's GitHub statistics"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vaish230&layout=compact&hide_border=true&bg_color=0D1117&title_color=C084FC&text_color=E5E7EB" width="41%" alt="Vaish's most used languages"/>
-
-</div>
-
----
 
 ## 🏅 A few milestones
 
