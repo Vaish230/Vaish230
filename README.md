@@ -138,7 +138,7 @@ An AI chat experience built around conversations, user authentication and an LLM
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Vaish230&show_icons=true&hide_border=true&include_all_commits=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=E6EDF3&rank_icon=github" width="90%" alt="Vaish's GitHub statistics"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Vaish230&theme=github_dark" width="90%" alt="Vaish's GitHub statistics"/>
 
 </div>
 
