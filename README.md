@@ -134,11 +134,16 @@ An AI chat experience built around conversations, user authentication and an LLM
 
 ---
 
-## 📊 GitHub at a glance
+## 📊 GitHub analytics
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Vaish230&theme=github_dark" width="90%" alt="Vaish's GitHub statistics"/>
+<img src="https://streak-stats.demolab.com?user=Vaish230&theme=dark&hide_border=true&background=0D1117&ring=A855F7&fire=D946EF&currStreakNum=F5F3FF&sideNums=F5F3FF&currStreakLabel=C084FC&sideLabels=A78BFA&dates=9CA3AF" width="90%" alt="Vaish's GitHub contribution streak"/>
+
+<br/>
+
+<img src="https://github-readme-stats.vercel.app/api?username=Vaish230&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C084FC&icon_color=A855F7&text_color=E5E7EB&rank_icon=github" width="49%" alt="Vaish's GitHub statistics"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vaish230&layout=compact&hide_border=true&bg_color=0D1117&title_color=C084FC&text_color=E5E7EB" width="41%" alt="Vaish's most used languages"/>
 
 </div>
 
